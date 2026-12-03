@@ -13,6 +13,7 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
 
 COPY src/law_assisstant ./src/law_assisstant
+COPY .env ./.env
 
 RUN useradd --create-home --uid 10001 appuser \
     && mkdir -p /app/tmp \
