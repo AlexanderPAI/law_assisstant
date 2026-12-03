@@ -1,0 +1,7 @@
+services:
+
+  agent:
+    build:
+      context: .
+      dockerfile: infra/agent.dockerfile
+    container_name: agent
